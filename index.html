@@ -153,7 +153,7 @@
         <div><span class="app-eyebrow">ACCOUNT OVERVIEW</span><h1 id="dashboard-title">Overview</h1></div>
         <div class="account-chip"><span class="account-avatar">T</span><span id="wallet-address">Wallet not connected</span><span class="connected-dot"></span></div>
       </header>
-      <div class="integration-alert"><b>Setup required</b><span>Wallet sign-in, Supabase, and mining-pool data are not configured. No balances or rewards are displayed until verified data is connected.</span></div>
+      <div class="integration-alert"><b id="backend-status">Checking Supabase setup</b><span id="backend-message">Account balances and mining rewards remain unavailable until secure authentication and verified data sources are configured.</span></div>
       <div class="view-panel active" data-panel="overview">
         <div class="summary-grid">
           <article class="summary-card"><span>Available balance</span><strong>— <small>TRX</small></strong><em>Waiting for verified account data</em></article>
@@ -167,7 +167,7 @@
         <article class="dashboard-card history-card"><div class="card-heading"><div><h2>Recent transactions</h2><p>Deposits and withdrawals with public transaction references</p></div><button class="subtle-button" data-view="history">View all</button></div><div class="empty-row">Transaction history will appear after the verified chain integration is configured.</div></article>
       </div>
       <div class="view-panel" data-panel="mining"><article class="dashboard-card full-card"><div class="card-heading"><div><h2>Mining</h2><p>Rewards will be calculated from authenticated mining-pool records.</p></div></div><div class="empty-state"><div class="empty-icon">⌁</div><b>Pool adapter not configured</b><p>No fabricated mining speed or rewards are shown. Configure a provider adapter and verify its records to enable this page.</p></div></article></div>
-      <div class="view-panel" data-panel="plans-view"><div class="portal-plans"><div class="card-heading"><div><h2>Mining plans</h2><p>Published plan terms; rewards are variable and not guaranteed.</p></div></div><div class="portal-plan-grid">
+      <div class="view-panel" data-panel="plans-view"><div class="portal-plans"><div class="card-heading"><div><h2>Mining plans</h2><p>Published plan terms; rewards are variable and not guaranteed.</p></div></div><div class="portal-plan-grid" id="portal-plan-grid">
         <article class="portal-plan"><span>STARTER</span><b>10 TRX</b><small>10 HP · 30 days · variable rewards</small></article><article class="portal-plan"><span>BASIC</span><b>50 TRX</b><small>50 HP · 30 days · variable rewards</small></article><article class="portal-plan"><span>PRO</span><b>100 TRX</b><small>100 HP · 30 days · variable rewards</small></article><article class="portal-plan"><span>ELITE</span><b>1,000 TRX</b><small>1,000 HP · 30 days · variable rewards</small></article>
       </div></div></div>
       <div class="view-panel" data-panel="deposits"><article class="dashboard-card full-card"><div class="card-heading"><div><h2>Deposits</h2><p>Deposit tracking requires an approved chain-monitoring integration.</p></div></div><div class="empty-state"><div class="empty-icon">↓</div><b>Deposit monitoring is not enabled</b><p>No deposit address is shown until the backend can generate and verify transaction records.</p></div></article></div>
