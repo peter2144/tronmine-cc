@@ -6,8 +6,11 @@ export default function handler(request, response) {
     return;
   }
 
-  const projectUrl = process.env.SUPABASE_URL;
-  const publishableKey = process.env.SUPABASE_ANON_KEY;
+  const projectUrl =
+    process.env.NEXT_PUBLIC_SUPABASE_URL || process.env.SUPABASE_URL;
+  const publishableKey =
+    process.env.NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY ||
+    process.env.SUPABASE_ANON_KEY;
 
   if (!projectUrl || !publishableKey) {
     response.status(503).json({ error: "Supabase environment variables are not configured." });
